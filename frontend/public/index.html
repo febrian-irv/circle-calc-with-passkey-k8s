@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Circle Calculator with Passkey</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div id="auth-section">
+        <h1>Welcome to Circle Calculator</h1>
+        <p>Please authenticate to continue</p>
+        <div class="auth-buttons">
+          <button id="registerBtn" class="btn">Register</button>
+          <button id="loginBtn" class="btn btn-primary">Login</button>
+        </div>
+        <div id="username-section" style="display: none">
+          <input
+            type="text"
+            id="username"
+            placeholder="Enter username"
+            class="input-field"
+          />
+          <button id="submitUsername" class="btn btn-primary">Continue</button>
+          <button id="cancelAuth" class="btn">Cancel</button>
+        </div>
+      </div>
+
+      <div id="calculator-section" style="display: none">
+        <h1>Circle Calculator</h1>
+        <p id="welcome-message"></p>
+        <button id="logoutBtn" class="btn btn-small">Logout</button>
+
+        <div class="calculator">
+          <div class="input-group">
+            <label for="diameter">Diameter (d):</label>
+            <input
+              type="number"
+              id="diameter"
+              placeholder="Enter diameter"
+              class="input-field"
+              step="0.01"
+            />
+          </div>
+          <button id="calculateBtn" class="btn btn-primary">Calculate</button>
+
+          <div id="results" style="display: none">
+            <h2>Results:</h2>
+            <div class="result-item">
+              <strong>Luas (Area):</strong> <span id="luas"></span>
+            </div>
+            <div class="result-item">
+              <strong>Keliling (Circumference):</strong>
+              <span id="keliling"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="message" class="message"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
